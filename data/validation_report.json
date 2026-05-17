@@ -1,0 +1,24 @@
+{
+  "official_hero_count": 130,
+  "heroes_static_count": 130,
+  "hero_matchups_count": 16900,
+  "expected_matchups": 16900,
+  "self_matchups": 130,
+  "invalid_score_count": 0,
+  "lane_score_5_ratio": 0.05,
+  "teamfight_score_5_ratio": 0.0479,
+  "same_score_hero_count": 0,
+  "csv_files": [
+    "data/heroes_static.csv",
+    "data/role_lane_matrix.csv",
+    "data/hero_matchups.csv",
+    "data/synergy_systems.csv",
+    "data/season_strength.csv",
+    "data/lineup_traits.csv",
+    "data/items_runes.csv",
+    "data/solver_rules.csv",
+    "data/scoring_base.csv"
+  ],
+  "json_file": "data/hok_counter_dataset.json",
+  "passed": true
+}

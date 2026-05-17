@@ -1,0 +1,7 @@
+﻿rule_id,rule_name,rule_value,weight,note
+positions_required,五位置強制補位,對抗路|打野|中路|發育路|遊走,1,每套推薦陣容必須覆蓋五位置
+offlane_penalty,非常規分路懲罰,非 normal_lanes 命中扣分,0.15,可搖擺分路不扣分
+rank_weight_high,高分段權重,對位0.30|版本0.20|互補0.20|適配0.15|聯動0.10|容錯0.05,1,巔峰/高分段預設
+rank_weight_low,低分段權重,容錯0.20|版本0.20|對位0.25|互補0.15|適配0.10|聯動0.10,1,降低操作門檻風險
+main_hero_field,本命英雄預留,preferred_hero_ids,0,使用者自定義加權
+ban_hero_field,禁用英雄預留,banned_hero_ids,0,推薦時排除
